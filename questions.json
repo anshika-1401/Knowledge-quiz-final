@@ -1,0 +1,84 @@
+{
+  "round1": [
+    { "text": "What is the capital of India?", "options": ["Mumbai", "New Delhi", "Kolkata", "Chennai"], "answer": 1, "explanation": "New Delhi has been the capital of India since 1911.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Who wrote the Indian National Anthem 'Jana Gana Mana'?", "options": ["Bankim Chandra", "Rabindranath Tagore", "Sarojini Naidu", "Mahatma Gandhi"], "answer": 1, "explanation": "Rabindranath Tagore composed Jana Gana Mana in 1911.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which country is home to the Kangaroo?", "options": ["South Africa", "Australia", "New Zealand", "Kenya"], "answer": 1, "explanation": "Kangaroos are indigenous to Australia.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Who was the first person to walk on the Moon?", "options": ["Yuri Gagarin", "Buzz Aldrin", "Neil Armstrong", "John Glenn"], "answer": 2, "explanation": "Neil Armstrong walked on the Moon on July 20, 1969.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the national emblem of India?", "options": ["Lion Capital of Ashoka", "Royal Bengal Tiger", "Peacock", "Lotus"], "answer": 0, "explanation": "The State Emblem of India is an adaptation of the Lion Capital of Ashoka at Sarnath.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which currency is used in Japan?", "options": ["Yuan", "Won", "Yen", "Ringgit"], "answer": 2, "explanation": "The Yen is the official currency of Japan.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which river is known as the 'Sorrow of Bihar'?", "answer": "Kosi", "explanation": "The Kosi river causes severe and frequent flooding in Bihar.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the chemical formula of common table salt?", "answer": "NaCl", "explanation": "Common table salt is Sodium Chloride (NaCl).", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Who was the first President of India?", "answer": "Dr. Rajendra Prasad", "explanation": "Dr. Rajendra Prasad served as the first President of India from 1950 to 1962.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which planet in our solar system is known as the Red Planet?", "answer": "Mars", "explanation": "Mars is called the Red Planet due to the iron oxide (rust) on its surface.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What instrument is used to measure body temperature?", "answer": "Thermometer", "explanation": "A thermometer is used to measure temperature, commonly in Celsius or Fahrenheit.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which organ is considered the 'brain' of the computer?", "answer": "CPU", "explanation": "The Central Processing Unit (CPU) executes instructions of a computer program.", "mediaType": "none", "mediaUrl": "" }
+  ],
+  "round2": [
+    { "text": "What is the atomic number of Oxygen?", "options": ["6", "7", "8", "16"], "answer": 2, "explanation": "Oxygen has an atomic number of 8.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which organelle is known as the powerhouse of the cell?", "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi Body"], "answer": 2, "explanation": "Mitochondria generate most of the cell's supply of adenosine triphosphate (ATP).", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the lightest chemical element in the periodic table?", "options": ["Helium", "Hydrogen", "Lithium", "Oxygen"], "answer": 1, "explanation": "Hydrogen is the lightest and most abundant chemical substance in the universe.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the SI unit of electrical resistance?", "options": ["Volt", "Ampere", "Ohm", "Watt"], "answer": 2, "explanation": "The Ohm (Ω) is the unit of electrical resistance.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which gas is commonly filled in electric bulbs to prevent filament oxidation?", "options": ["Argon", "Oxygen", "Hydrogen", "Carbon Dioxide"], "answer": 0, "explanation": "Argon is an inert gas used in bulbs to prolong the filament life.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which defect of vision is corrected by using a concave lens?", "options": ["Myopia", "Hypermetropia", "Presbyopia", "Astigmatism"], "answer": 0, "explanation": "Myopia (near-sightedness) is corrected using a diverging (concave) lens.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What does HTML stand for in web development?", "answer": "HyperText Markup Language", "explanation": "HTML is the standard markup language for creating web pages.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which metal remains liquid at room temperature?", "answer": "Mercury", "explanation": "Mercury (Hg) is the only metal that is liquid at standard conditions for temperature and pressure.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the SI unit of force?", "answer": "Newton", "explanation": "The Newton (N) is the SI unit of force, named after Sir Isaac Newton.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What gas do plants absorb from the atmosphere during photosynthesis?", "answer": "Carbon Dioxide", "explanation": "Plants take in Carbon Dioxide (CO2) and release Oxygen (O2) during photosynthesis.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What element is the hardest known natural substance on Earth?", "answer": "Diamond", "explanation": "Diamond is a solid form of carbon with its atoms arranged in a crystal structure.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What force keeps the planets in orbit around the Sun?", "answer": "Gravity", "explanation": "Gravitational pull between the Sun and the planets keeps them in their respective orbits.", "mediaType": "none", "mediaUrl": "" }
+  ],
+  "round3": [
+    { "text": "What is the value of 5 factorial (5!)?", "options": ["60", "120", "24", "150"], "answer": 1, "explanation": "5! = 5 * 4 * 3 * 2 * 1 = 120.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the square root of 225?", "options": ["13", "14", "15", "25"], "answer": 2, "explanation": "15 * 15 = 225.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "How many degrees are in a straight line angle?", "options": ["90", "180", "270", "360"], "answer": 1, "explanation": "A straight angle measures exactly 180 degrees.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the next number in the sequence: 2, 4, 8, 16, ...?", "options": ["20", "24", "32", "64"], "answer": 2, "explanation": "Each term is multiplied by 2 to get the next term.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the area of a square with a side length of 12 cm?", "options": ["48 sq cm", "144 sq cm", "24 sq cm", "96 sq cm"], "answer": 1, "explanation": "Area of a square = side * side = 12 * 12 = 144 sq cm.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the average of 10, 20, 30, 40, and 50?", "options": ["25", "30", "35", "40"], "answer": 1, "explanation": "Sum = 150. Count = 5. Average = 150 / 5 = 30.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the value of Pi (π) up to 2 decimal places?", "answer": "3.14", "explanation": "Pi is approximately equal to 3.14159, rounded to 3.14.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "How many faces does a standard cube have?", "answer": "6", "explanation": "A cube has 6 square faces, 12 edges, and 8 vertices.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What name is given to a polygon with 8 sides?", "answer": "Octagon", "explanation": "An octagon is an 8-sided polygon.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the sum of the interior angles of a triangle?", "answer": "180", "explanation": "The interior angles of any Euclidean triangle always sum to 180 degrees.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the only even prime number?", "answer": "2", "explanation": "2 is the smallest and the only even prime number; all other evens are divisible by 2.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Write the algebraic formula for the perimeter of a rectangle (use l for length, w for width).", "answer": "2*(l+w)", "explanation": "Perimeter is the sum of all sides: l + w + l + w = 2l + 2w = 2*(l+w).", "mediaType": "none", "mediaUrl": "" }
+  ],
+  "round4": [
+    { "text": "Who was sworn in as the Prime Minister of India for a third consecutive term in 2024?", "options": ["Rahul Gandhi", "Narendra Modi", "Amit Shah", "Yogi Adityanath"], "answer": 1, "explanation": "Narendra Modi was sworn in as PM in June 2024 for his third term.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which city hosted the 2024 Summer Olympic Games?", "options": ["Tokyo", "London", "Paris", "Los Angeles"], "answer": 2, "explanation": "The 2024 Olympics were held in Paris, France.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which country won the ICC Men's T20 World Cup 2024?", "options": ["South Africa", "Australia", "India", "England"], "answer": 2, "explanation": "India won the T20 World Cup 2024 by defeating South Africa in the final.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the name of India's solar mission launched in September 2023?", "options": ["Chandrayaan-3", "Gaganyaan", "Aditya-L1", "Mangalyaan"], "answer": 2, "explanation": "Aditya-L1 is India's first solar observatory mission.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Who is the current CEO of Microsoft?", "options": ["Sundar Pichai", "Satya Nadella", "Tim Cook", "Andy Jassy"], "answer": 1, "explanation": "Satya Nadella has been Microsoft's CEO since 2014.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which is the largest country in the world by land area?", "options": ["Canada", "China", "USA", "Russia"], "answer": 3, "explanation": "Russia is the largest country, covering over 17 million square kilometers.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the name of ISRO's successful lunar mission that landed near the Moon's South Pole in 2023?", "answer": "Chandrayaan-3", "explanation": "Chandrayaan-3 landed successfully on August 23, 2023.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the capital city of Uttar Pradesh?", "answer": "Lucknow", "explanation": "Lucknow is the capital and largest city of Uttar Pradesh.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the official currency of the United Kingdom?", "answer": "Pound Sterling", "explanation": "The Pound Sterling (£) is the currency of the UK.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Who is the current President of India?", "answer": "Droupadi Murmu", "explanation": "Droupadi Murmu took office as the 15th President of India in July 2022.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Who is the founder and CEO of SpaceX and Tesla?", "answer": "Elon Musk", "explanation": "Elon Musk leads both Tesla and SpaceX.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What does WWW stand for in a website address?", "answer": "World Wide Web", "explanation": "WWW stands for the World Wide Web.", "mediaType": "none", "mediaUrl": "" }
+  ],
+  "round5": [
+    { "text": "Who is famously known as the 'Nightingale of India'?", "options": ["Asha Bhosle", "Lata Mangeshkar", "Shreya Ghoshal", "Sarojini Naidu"], "answer": 1, "explanation": "Lata Mangeshkar was awarded the Bharat Ratna and is widely known by this honor.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which acclaimed director directed both the Baahubali franchise and the Oscar-winning movie RRR?", "options": ["Sanjay Leela Bhansali", "Karan Johar", "S.S. Rajamouli", "Maniratnam"], "answer": 2, "explanation": "S.S. Rajamouli is the visionary director behind these blockbusters.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Who plays the character of Tony Stark / Iron Man in the Marvel Cinematic Universe?", "options": ["Robert Downey Jr.", "Chris Evans", "Mark Ruffalo", "Chris Hemsworth"], "answer": 0, "explanation": "Robert Downey Jr. portrayed Iron Man from 2008 to 2019.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which classical keyboard instrument has a standard set of 88 keys?", "options": ["Harpsichord", "Organ", "Piano", "Synthesizer"], "answer": 2, "explanation": "A standard piano contains 88 keys (52 white keys and 36 black keys).", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which song from the movie RRR won the Oscar for Best Original Song in 2023?", "answer": "Naatu Naatu", "explanation": "Naatu Naatu composed by M. M. Keeravani won the Academy Award.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the name of the lion cub who is the main character in Disney's 'The Lion King'?", "answer": "Simba", "explanation": "Simba is the protagonist of The Lion King.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which Indian film is the highest-grossing film of all time globally?", "answer": "Dangal", "explanation": "Dangal, starring Aamir Khan, remains the highest-grossing Indian film.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the name of the school of witchcraft and wizardry that Harry Potter attends?", "answer": "Hogwarts", "explanation": "Harry Potter attends Hogwarts School of Witchcraft and Wizardry.", "mediaType": "none", "mediaUrl": "" }
+  ],
+  "round6": [
+    { "text": "What is the hardest natural substance found on Earth?", "options": ["Iron", "Diamond", "Quartz", "Platinum"], "answer": 1, "explanation": "Diamond is a crystalline allotrope of carbon and is the hardest natural material.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which gas is most commonly used in fire extinguishers?", "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"], "answer": 2, "explanation": "Carbon Dioxide smothers the fire by cutting off the oxygen supply.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What gas constitutes about 78% of the Earth's atmosphere?", "options": ["Oxygen", "Nitrogen", "Argon", "Carbon Dioxide"], "answer": 1, "explanation": "Nitrogen is the most abundant gas in the atmosphere (approx 78%).", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the capital city of Australia?", "answer": "Canberra", "explanation": "Canberra is the federal capital of Australia, chosen as a compromise between Sydney and Melbourne.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which is the largest hot desert in the world?", "answer": "Sahara", "explanation": "The Sahara is the largest hot desert (Antarctica and the Arctic are larger but are cold deserts).", "mediaType": "none", "mediaUrl": "" },
+    { "text": "How many bones are in the adult human skeleton?", "answer": "206", "explanation": "The human skeleton consists of 206 bones in adulthood.", "mediaType": "none", "mediaUrl": "" }
+  ],
+  "round7": [
+    { "text": "Who was the first woman Prime Minister of India?", "options": ["Pratibha Patil", "Indira Gandhi", "Sarojini Naidu", "Sushma Swaraj"], "answer": 1, "explanation": "Indira Gandhi served as Prime Minister from 1966 to 1977 and 1980 to 1984.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Which is the longest river in the world?", "options": ["Amazon", "Nile", "Yangtze", "Mississippi"], "answer": 1, "explanation": "The Nile River is historically considered the longest river, spanning about 6,650 km.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "On which continent is the Sahara Desert located?", "options": ["Asia", "Africa", "South America", "Australia"], "answer": 1, "explanation": "The Sahara Desert covers much of Northern Africa.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the Golden Ratio value (approximate up to 3 decimal places)?", "answer": "1.618", "explanation": "The golden ratio, represented by the Greek letter Phi, is approximately 1.618.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "Who is credited with inventing the telephone?", "answer": "Alexander Graham Bell", "explanation": "Alexander Graham Bell was awarded the first US patent for the telephone in 1876.", "mediaType": "none", "mediaUrl": "" },
+    { "text": "What is the square root of 625?", "answer": "25", "explanation": "25 * 25 = 625.", "mediaType": "none", "mediaUrl": "" }
+  ]
+}
